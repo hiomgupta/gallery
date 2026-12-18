@@ -13,8 +13,10 @@ const fullscreenBtn = document.querySelector("#fullscreenBtn");
 
 const cards = [];
 const radius = 880;
+let cardScale = 1;
 let expectedImages = 0;
 let settledImages = 0;
+let failedImages = 0;
 let galleryRevealed = false;
 let sceneReady = false;
 const state = {
@@ -33,22 +35,24 @@ const state = {
 };
 
 function buildCards() {
-  const columns = 22;
-  const rows = 7;
+  const rows = Math.max(7, Math.ceil(Math.sqrt(projects.length * 7 / 22)));
+  const columns = Math.ceil(projects.length / rows);
+  cardScale = Math.min(1, 22 / columns, 7 / rows);
   const latitudeMin = -0.78;
   const latitudeMax = 0.78;
 
-  expectedImages = columns * rows;
+  expectedImages = projects.length;
 
   for (let row = 0; row < rows; row++) {
     const rowRatio = row / (rows - 1);
     const phi = latitudeMin + (latitudeMax - latitudeMin) * rowRatio;
     const rowOffset = (row % 2) * (Math.PI / columns);
 
-    for (let column = 0; column < columns; column++) {
+    const rowColumns = Math.min(columns, projects.length - row * columns);
+    for (let column = 0; column < rowColumns; column++) {
       const index = row * columns + column;
-      const project = projects[index % projects.length];
-      const theta = (column / columns) * Math.PI * 2 - Math.PI + rowOffset;
+      const project = projects[index];
+      const theta = (column / rowColumns) * Math.PI * 2 - Math.PI + rowOffset;
       const jitterTheta = Math.sin(index * 2.17) * 0.035;
       const jitterPhi = Math.cos(index * 1.31) * 0.026;
 
@@ -67,7 +71,19 @@ function createCard(project, theta, phi) {
     </span>
   `;
   const image = button.querySelector("img");
-  const markSettled = () => {
+  image.decoding = "async";
+  let settling = false;
+  const markSettled = async () => {
+    if (settling) return;
+    settling = true;
+    try {
+      if (!image.naturalWidth) throw new Error("Image could not be loaded");
+      await image.decode();
+    } catch (error) {
+      failedImages += 1;
+      button.hidden = true;
+      console.warn(`Gallery image unavailable: ${project.image}`, error);
+    }
     settledImages += 1;
     updateLoading();
   };
@@ -89,8 +105,8 @@ function createCard(project, theta, phi) {
 function updateLoading() {
   if (!loading || !expectedImages) return;
 
-  const progress = Math.min(100, Math.round((settledImages / expectedImages) * 100));
-  loading.textContent = `Loading... ${progress}%`;
+  const progress = Math.floor((settledImages / expectedImages) * 100);
+  loading.textContent = `Loading... ${progress}%${failedImages ? ` (${failedImages} unavailable)` : ""}`;
 
   if (sceneReady && settledImages >= expectedImages) revealGallery();
 }
@@ -139,7 +155,7 @@ function renderCards() {
 
     card.element.style.pointerEvents = opacity > 0.18 ? "auto" : "none";
     card.element.style.zIndex = `${Math.round(scale * 1000)}`;
-    card.element.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%) rotateY(${bend}deg) scale(${scale})`;
+    card.element.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%) rotateY(${bend}deg) scale(${scale * cardScale})`;
   });
 }
 
@@ -202,10 +218,10 @@ function closeProject() {
   });
 }
 
-function revealGallery() {
-  if (galleryRevealed) return;
+function revealGallery(allowIncomplete = false) {
+  if (galleryRevealed || !sceneReady || !expectedImages ||
+      (!allowIncomplete && settledImages < expectedImages)) return;
   galleryRevealed = true;
-  if (loading) loading.textContent = "Loading... 100%";
 
   const finishReveal = () => {
     if (cache) {
@@ -415,7 +431,9 @@ async function initGallery() {
   try {
     // Load the JSON file we just generated
     const response = await fetch('./projects.json');
+    if (!response.ok) throw new Error(`Gallery request failed (${response.status})`);
     projects = await response.json();
+    if (!Array.isArray(projects) || !projects.length) throw new Error("No gallery images found");
 
     // Now that we have the data, build the 3D world!
     buildCards();
@@ -424,7 +442,7 @@ async function initGallery() {
     setupThree();
     sceneReady = true;
     updateLoading();
-    window.setTimeout(revealGallery, 2500);
+    window.setTimeout(() => revealGallery(true), 7000);
 
     
   } catch (error) {

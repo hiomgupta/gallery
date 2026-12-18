@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="grid-page">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>om.g Photo Folders</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="grid-header">
+      <a href="./index.html">Back to sphere</a>
+      <h1>Photo folders</h1>
+      <p>Open a folder to see its photos. Folders are inferred from filenames, not photo content or metadata.</p>
+      <p id="gridStatus" role="status">Loading photos...</p>
+    </header>
+    <main>
+      <div id="folderList" class="folder-grid" aria-label="Photo folders"></div>
+      <section id="photoSets" class="photo-set" hidden>
+        <button id="backToFolders" type="button">Back to folders</button>
+        <h2 id="folderTitle" tabindex="-1"></h2>
+        <div id="folderPhotos" class="photo-grid"></div>
+      </section>
+    </main>
+    <dialog id="gridPreview" aria-label="Image preview">
+      <button id="gridClose" type="button" aria-label="Close image preview">Close</button>
+      <img id="gridImage" alt="" />
+      <p id="gridCaption"></p>
+    </dialog>
+    <script type="module" src="./grid.js"></script>
+  </body>
+</html>
