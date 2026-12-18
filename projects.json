@@ -1,15 +1,307 @@
 [
   {
+    "title": "1 DSC08002",
+    "image": "images/1-DSC08002.jpg"
+  },
+  {
+    "title": "1 DSC08204",
+    "image": "images/1-DSC08204.jpg"
+  },
+  {
+    "title": "1 DSC08204 1",
+    "image": "images/1-DSC08204_1.jpg"
+  },
+  {
+    "title": "1 IMG 0611",
+    "image": "images/1-IMG_0611.jpg"
+  },
+  {
+    "title": "1 IMG 5973",
+    "image": "images/1-IMG_5973.jpg"
+  },
+  {
+    "title": "1 PXLCAM 1790384780860",
+    "image": "images/1-PXLCAM_1790384780860.jpg"
+  },
+  {
     "title": "1",
     "image": "images/1.webp"
+  },
+  {
+    "title": "10 20260328 190642",
+    "image": "images/10-20260328_190642.jpg"
+  },
+  {
+    "title": "10 DSC08035",
+    "image": "images/10-DSC08035.jpg"
+  },
+  {
+    "title": "10 DSC08305",
+    "image": "images/10-DSC08305.jpg"
+  },
+  {
+    "title": "10 DSC08305 1",
+    "image": "images/10-DSC08305_1.jpg"
+  },
+  {
+    "title": "10 IMG 0724",
+    "image": "images/10-IMG_0724.jpg"
+  },
+  {
+    "title": "10 PXLCAM 1790386162990",
+    "image": "images/10-PXLCAM_1790386162990.jpg"
+  },
+  {
+    "title": "11 DSC08036",
+    "image": "images/11-DSC08036.jpg"
+  },
+  {
+    "title": "11 DSC08306",
+    "image": "images/11-DSC08306.jpg"
+  },
+  {
+    "title": "11 DSC08306 1",
+    "image": "images/11-DSC08306_1.jpg"
+  },
+  {
+    "title": "11 IMG 0734",
+    "image": "images/11-IMG_0734.jpg"
+  },
+  {
+    "title": "11 IMG 6246",
+    "image": "images/11-IMG_6246.jpg"
+  },
+  {
+    "title": "11 PXLCAM 1790386205787",
+    "image": "images/11-PXLCAM_1790386205787.jpg"
   },
   {
     "title": "11",
     "image": "images/11.webp"
   },
   {
+    "title": "12 DSC08037",
+    "image": "images/12-DSC08037.jpg"
+  },
+  {
+    "title": "12 DSC08307",
+    "image": "images/12-DSC08307.jpg"
+  },
+  {
+    "title": "12 DSC08307 1",
+    "image": "images/12-DSC08307_1.jpg"
+  },
+  {
+    "title": "12 IMG 0755",
+    "image": "images/12-IMG_0755.jpg"
+  },
+  {
+    "title": "12 IMG 6255",
+    "image": "images/12-IMG_6255.jpg"
+  },
+  {
+    "title": "12 PXLCAM 1790384762923",
+    "image": "images/12-PXLCAM_1790384762923.jpg"
+  },
+  {
+    "title": "13 DSC08048",
+    "image": "images/13-DSC08048.jpg"
+  },
+  {
+    "title": "13 DSC08310",
+    "image": "images/13-DSC08310.jpg"
+  },
+  {
+    "title": "13 DSC08310 1",
+    "image": "images/13-DSC08310_1.jpg"
+  },
+  {
+    "title": "13 IMG 0764",
+    "image": "images/13-IMG_0764.jpg"
+  },
+  {
+    "title": "13 IMG 6325",
+    "image": "images/13-IMG_6325.jpg"
+  },
+  {
+    "title": "13 PXLCAM 1790385569194",
+    "image": "images/13-PXLCAM_1790385569194.jpg"
+  },
+  {
+    "title": "14 DSC08049",
+    "image": "images/14-DSC08049.jpg"
+  },
+  {
+    "title": "14 DSC08313",
+    "image": "images/14-DSC08313.jpg"
+  },
+  {
+    "title": "14 DSC08313 1",
+    "image": "images/14-DSC08313_1.jpg"
+  },
+  {
+    "title": "14 IMG 0772",
+    "image": "images/14-IMG_0772.jpg"
+  },
+  {
+    "title": "14 IMG 6342",
+    "image": "images/14-IMG_6342.jpg"
+  },
+  {
+    "title": "14 PXLCAM 1790385666933",
+    "image": "images/14-PXLCAM_1790385666933.jpg"
+  },
+  {
+    "title": "15 20260329 065310",
+    "image": "images/15-20260329_065310.jpg"
+  },
+  {
+    "title": "15 DSC08053",
+    "image": "images/15-DSC08053.jpg"
+  },
+  {
+    "title": "15 DSC08316",
+    "image": "images/15-DSC08316.jpg"
+  },
+  {
+    "title": "15 DSC08316 1",
+    "image": "images/15-DSC08316_1.jpg"
+  },
+  {
+    "title": "15 IMG 0775",
+    "image": "images/15-IMG_0775.jpg"
+  },
+  {
+    "title": "15 PXLCAM 1790385739096",
+    "image": "images/15-PXLCAM_1790385739096.jpg"
+  },
+  {
+    "title": "16 DSC08056",
+    "image": "images/16-DSC08056.jpg"
+  },
+  {
+    "title": "16 DSC08322",
+    "image": "images/16-DSC08322.jpg"
+  },
+  {
+    "title": "16 DSC08322 1",
+    "image": "images/16-DSC08322_1.jpg"
+  },
+  {
+    "title": "16 IMG 0780",
+    "image": "images/16-IMG_0780.jpg"
+  },
+  {
+    "title": "16 IMG 6372",
+    "image": "images/16-IMG_6372.jpg"
+  },
+  {
+    "title": "17 DSC08058",
+    "image": "images/17-DSC08058.jpg"
+  },
+  {
+    "title": "17 DSC08327",
+    "image": "images/17-DSC08327.jpg"
+  },
+  {
+    "title": "17 DSC08327 1",
+    "image": "images/17-DSC08327_1.jpg"
+  },
+  {
+    "title": "17 IMG 0784",
+    "image": "images/17-IMG_0784.jpg"
+  },
+  {
+    "title": "17 IMG 6382",
+    "image": "images/17-IMG_6382.jpg"
+  },
+  {
+    "title": "18 20260329 070833",
+    "image": "images/18-20260329_070833.jpg"
+  },
+  {
+    "title": "18 DSC08064",
+    "image": "images/18-DSC08064.jpg"
+  },
+  {
+    "title": "18 DSC08376",
+    "image": "images/18-DSC08376.jpg"
+  },
+  {
+    "title": "18 DSC08376 1",
+    "image": "images/18-DSC08376_1.jpg"
+  },
+  {
+    "title": "18 IMG 0786",
+    "image": "images/18-IMG_0786.jpg"
+  },
+  {
+    "title": "19 20260329 070856",
+    "image": "images/19-20260329_070856.jpg"
+  },
+  {
+    "title": "19 DSC08067",
+    "image": "images/19-DSC08067.jpg"
+  },
+  {
+    "title": "19 DSC08427",
+    "image": "images/19-DSC08427.jpg"
+  },
+  {
+    "title": "19 DSC08427 1",
+    "image": "images/19-DSC08427_1.jpg"
+  },
+  {
+    "title": "19 IMG 0794",
+    "image": "images/19-IMG_0794.jpg"
+  },
+  {
+    "title": "2 DSC08011",
+    "image": "images/2-DSC08011.jpg"
+  },
+  {
+    "title": "2 DSC08216",
+    "image": "images/2-DSC08216.jpg"
+  },
+  {
+    "title": "2 DSC08216 1",
+    "image": "images/2-DSC08216_1.jpg"
+  },
+  {
+    "title": "2 Fxn 2026 03 28 171500390CF92D320B",
+    "image": "images/2-fxn 2026-03-28 171500390CF92D320B.jpg"
+  },
+  {
+    "title": "2 IMG 0612",
+    "image": "images/2-IMG_0612.jpg"
+  },
+  {
+    "title": "2 PXLCAM 1790384802700",
+    "image": "images/2-PXLCAM_1790384802700.jpg"
+  },
+  {
     "title": "2",
     "image": "images/2.webp"
+  },
+  {
+    "title": "20 DSC08081",
+    "image": "images/20-DSC08081.jpg"
+  },
+  {
+    "title": "20 DSC08428",
+    "image": "images/20-DSC08428.jpg"
+  },
+  {
+    "title": "20 DSC08428 1",
+    "image": "images/20-DSC08428_1.jpg"
+  },
+  {
+    "title": "20 IMG 0832",
+    "image": "images/20-IMG_0832.jpg"
+  },
+  {
+    "title": "20 IMG 6415",
+    "image": "images/20-IMG_6415.jpg"
   },
   {
     "title": "20251215 210145",
@@ -68,20 +360,544 @@
     "image": "images/20260317_212754.webp"
   },
   {
+    "title": "20260317 213847",
+    "image": "images/20260317_213847.jpg"
+  },
+  {
+    "title": "20260317 220610",
+    "image": "images/20260317_220610.jpg"
+  },
+  {
+    "title": "20260317 221958",
+    "image": "images/20260317_221958.jpg"
+  },
+  {
     "title": "20260317 221958",
     "image": "images/20260317_221958.webp"
+  },
+  {
+    "title": "20260317 222042",
+    "image": "images/20260317_222042.jpg"
+  },
+  {
+    "title": "20260502 061442",
+    "image": "images/20260502_061442.jpg"
   },
   {
     "title": "20260502 061442",
     "image": "images/20260502_061442.webp"
   },
   {
+    "title": "21 20260329 071423",
+    "image": "images/21-20260329_071423.jpg"
+  },
+  {
+    "title": "21 DSC08086",
+    "image": "images/21-DSC08086.jpg"
+  },
+  {
+    "title": "21 DSC08455",
+    "image": "images/21-DSC08455.jpg"
+  },
+  {
+    "title": "21 DSC08455 1",
+    "image": "images/21-DSC08455_1.jpg"
+  },
+  {
+    "title": "22 DSC08088",
+    "image": "images/22-DSC08088.jpg"
+  },
+  {
+    "title": "22 DSC08467",
+    "image": "images/22-DSC08467.jpg"
+  },
+  {
+    "title": "22 DSC08467 1",
+    "image": "images/22-DSC08467_1.jpg"
+  },
+  {
+    "title": "22 IMG 6460",
+    "image": "images/22-IMG_6460.jpg"
+  },
+  {
+    "title": "23 DSC08094",
+    "image": "images/23-DSC08094.jpg"
+  },
+  {
+    "title": "23 DSC08476",
+    "image": "images/23-DSC08476.jpg"
+  },
+  {
+    "title": "23 DSC08476 1",
+    "image": "images/23-DSC08476_1.jpg"
+  },
+  {
+    "title": "23 IMG 6466",
+    "image": "images/23-IMG_6466.jpg"
+  },
+  {
+    "title": "24 DSC08096",
+    "image": "images/24-DSC08096.jpg"
+  },
+  {
+    "title": "24 IMG 6481",
+    "image": "images/24-IMG_6481.jpg"
+  },
+  {
+    "title": "25 DSC08101",
+    "image": "images/25-DSC08101.jpg"
+  },
+  {
+    "title": "25 IMG 6487",
+    "image": "images/25-IMG_6487.jpg"
+  },
+  {
+    "title": "26 DSC08107",
+    "image": "images/26-DSC08107.jpg"
+  },
+  {
+    "title": "26 IMG 6493",
+    "image": "images/26-IMG_6493.jpg"
+  },
+  {
+    "title": "27 20260329 073247",
+    "image": "images/27-20260329_073247.jpg"
+  },
+  {
+    "title": "27 DSC08114",
+    "image": "images/27-DSC08114.jpg"
+  },
+  {
+    "title": "28 DSC08120",
+    "image": "images/28-DSC08120.jpg"
+  },
+  {
+    "title": "28 IMG 6512",
+    "image": "images/28-IMG_6512.jpg"
+  },
+  {
+    "title": "29 DSC08126",
+    "image": "images/29-DSC08126.jpg"
+  },
+  {
+    "title": "29 IMG 6518",
+    "image": "images/29-IMG_6518.jpg"
+  },
+  {
+    "title": "3 20260328 184408",
+    "image": "images/3-20260328_184408.jpg"
+  },
+  {
+    "title": "3 DSC08013",
+    "image": "images/3-DSC08013.jpg"
+  },
+  {
+    "title": "3 DSC08217",
+    "image": "images/3-DSC08217.jpg"
+  },
+  {
+    "title": "3 DSC08217 1",
+    "image": "images/3-DSC08217_1.jpg"
+  },
+  {
+    "title": "3 IMG 0619",
+    "image": "images/3-IMG_0619.jpg"
+  },
+  {
+    "title": "3 PXLCAM 1790384838358",
+    "image": "images/3-PXLCAM_1790384838358.jpg"
+  },
+  {
     "title": "3",
     "image": "images/3.webp"
   },
   {
+    "title": "30 DSC08129",
+    "image": "images/30-DSC08129.jpg"
+  },
+  {
+    "title": "30 IMG 6520",
+    "image": "images/30-IMG_6520.jpg"
+  },
+  {
+    "title": "31 DSC08137",
+    "image": "images/31-DSC08137.jpg"
+  },
+  {
+    "title": "31 IMG 6533",
+    "image": "images/31-IMG_6533.jpg"
+  },
+  {
+    "title": "32 20260329 074303",
+    "image": "images/32-20260329_074303.jpg"
+  },
+  {
+    "title": "32 DSC08141",
+    "image": "images/32-DSC08141.jpg"
+  },
+  {
+    "title": "33 DSC08142",
+    "image": "images/33-DSC08142.jpg"
+  },
+  {
+    "title": "33 IMG 6541",
+    "image": "images/33-IMG_6541.jpg"
+  },
+  {
+    "title": "34 DSC08145",
+    "image": "images/34-DSC08145.jpg"
+  },
+  {
+    "title": "34 IMG 6562",
+    "image": "images/34-IMG_6562.jpg"
+  },
+  {
+    "title": "35 DSC08148",
+    "image": "images/35-DSC08148.jpg"
+  },
+  {
+    "title": "35 IMG 6568",
+    "image": "images/35-IMG_6568.jpg"
+  },
+  {
+    "title": "36 DSC08159",
+    "image": "images/36-DSC08159.jpg"
+  },
+  {
+    "title": "36 IMG 6586",
+    "image": "images/36-IMG_6586.jpg"
+  },
+  {
+    "title": "37 DSC08161",
+    "image": "images/37-DSC08161.jpg"
+  },
+  {
+    "title": "37 IMG 6590",
+    "image": "images/37-IMG_6590.jpg"
+  },
+  {
+    "title": "38 DSC08163",
+    "image": "images/38-DSC08163.jpg"
+  },
+  {
+    "title": "38 IMG 6595",
+    "image": "images/38-IMG_6595.jpg"
+  },
+  {
+    "title": "39 DSC08165",
+    "image": "images/39-DSC08165.jpg"
+  },
+  {
+    "title": "39 IMG 6636",
+    "image": "images/39-IMG_6636.jpg"
+  },
+  {
+    "title": "4 DSC08014",
+    "image": "images/4-DSC08014.jpg"
+  },
+  {
+    "title": "4 DSC08270",
+    "image": "images/4-DSC08270.jpg"
+  },
+  {
+    "title": "4 DSC08270 1",
+    "image": "images/4-DSC08270_1.jpg"
+  },
+  {
+    "title": "4 IMG 0625",
+    "image": "images/4-IMG_0625.jpg"
+  },
+  {
+    "title": "4 IMG 6159",
+    "image": "images/4-IMG_6159.jpg"
+  },
+  {
+    "title": "4 PXLCAM 1790384846760",
+    "image": "images/4-PXLCAM_1790384846760.jpg"
+  },
+  {
+    "title": "40 DSC08166",
+    "image": "images/40-DSC08166.jpg"
+  },
+  {
+    "title": "40 IMG 6640",
+    "image": "images/40-IMG_6640.jpg"
+  },
+  {
+    "title": "41 DSC08174",
+    "image": "images/41-DSC08174.jpg"
+  },
+  {
+    "title": "41 IMG 6646",
+    "image": "images/41-IMG_6646.jpg"
+  },
+  {
+    "title": "42 DSC08176",
+    "image": "images/42-DSC08176.jpg"
+  },
+  {
+    "title": "42 IMG 6656",
+    "image": "images/42-IMG_6656.jpg"
+  },
+  {
+    "title": "43 DSC08180",
+    "image": "images/43-DSC08180.jpg"
+  },
+  {
+    "title": "43 IMG 6662",
+    "image": "images/43-IMG_6662.jpg"
+  },
+  {
+    "title": "44 DSC08187",
+    "image": "images/44-DSC08187.jpg"
+  },
+  {
+    "title": "44 IMG 6664",
+    "image": "images/44-IMG_6664.jpg"
+  },
+  {
+    "title": "45 DSC08190",
+    "image": "images/45-DSC08190.jpg"
+  },
+  {
+    "title": "45 IMG 6667",
+    "image": "images/45-IMG_6667.jpg"
+  },
+  {
+    "title": "46 DSC08192",
+    "image": "images/46-DSC08192.jpg"
+  },
+  {
+    "title": "46 IMG 6670",
+    "image": "images/46-IMG_6670.jpg"
+  },
+  {
+    "title": "47 DSC08193",
+    "image": "images/47-DSC08193.jpg"
+  },
+  {
+    "title": "47 IMG 6674",
+    "image": "images/47-IMG_6674.jpg"
+  },
+  {
+    "title": "48 DSC08199",
+    "image": "images/48-DSC08199.jpg"
+  },
+  {
+    "title": "48 IMG 6684",
+    "image": "images/48-IMG_6684.jpg"
+  },
+  {
+    "title": "49 IMG 6685",
+    "image": "images/49-IMG_6685.jpg"
+  },
+  {
+    "title": "5 DSC08015",
+    "image": "images/5-DSC08015.jpg"
+  },
+  {
+    "title": "5 DSC08272",
+    "image": "images/5-DSC08272.jpg"
+  },
+  {
+    "title": "5 DSC08272 1",
+    "image": "images/5-DSC08272_1.jpg"
+  },
+  {
+    "title": "5 IMG 0630",
+    "image": "images/5-IMG_0630.jpg"
+  },
+  {
+    "title": "5 IMG 6167",
+    "image": "images/5-IMG_6167.jpg"
+  },
+  {
+    "title": "5 PXLCAM 1790384858229",
+    "image": "images/5-PXLCAM_1790384858229.jpg"
+  },
+  {
     "title": "5",
     "image": "images/5.webp"
+  },
+  {
+    "title": "50 IMG 6692",
+    "image": "images/50-IMG_6692.jpg"
+  },
+  {
+    "title": "51 IMG 6695",
+    "image": "images/51-IMG_6695.jpg"
+  },
+  {
+    "title": "52 IMG 6707",
+    "image": "images/52-IMG_6707.jpg"
+  },
+  {
+    "title": "53 IMG 6722",
+    "image": "images/53-IMG_6722.jpg"
+  },
+  {
+    "title": "54 IMG 6741",
+    "image": "images/54-IMG_6741.jpg"
+  },
+  {
+    "title": "55 IMG 6744",
+    "image": "images/55-IMG_6744.jpg"
+  },
+  {
+    "title": "56 IMG 6747",
+    "image": "images/56-IMG_6747.jpg"
+  },
+  {
+    "title": "57 IMG 6750",
+    "image": "images/57-IMG_6750.jpg"
+  },
+  {
+    "title": "58 IMG 6753",
+    "image": "images/58-IMG_6753.jpg"
+  },
+  {
+    "title": "59 IMG 6755",
+    "image": "images/59-IMG_6755.jpg"
+  },
+  {
+    "title": "6 DSC08020",
+    "image": "images/6-DSC08020.jpg"
+  },
+  {
+    "title": "6 DSC08276",
+    "image": "images/6-DSC08276.jpg"
+  },
+  {
+    "title": "6 DSC08276 1",
+    "image": "images/6-DSC08276_1.jpg"
+  },
+  {
+    "title": "6 IMG 0642",
+    "image": "images/6-IMG_0642.jpg"
+  },
+  {
+    "title": "6 IMG 6170",
+    "image": "images/6-IMG_6170.jpg"
+  },
+  {
+    "title": "6 PXLCAM 1790385022783",
+    "image": "images/6-PXLCAM_1790385022783.jpg"
+  },
+  {
+    "title": "60 IMG 6757",
+    "image": "images/60-IMG_6757.jpg"
+  },
+  {
+    "title": "61 IMG 6758",
+    "image": "images/61-IMG_6758.jpg"
+  },
+  {
+    "title": "62 IMG 6763",
+    "image": "images/62-IMG_6763.jpg"
+  },
+  {
+    "title": "63 IMG 6768",
+    "image": "images/63-IMG_6768.jpg"
+  },
+  {
+    "title": "64 IMG 6769",
+    "image": "images/64-IMG_6769.jpg"
+  },
+  {
+    "title": "65 IMG 6779",
+    "image": "images/65-IMG_6779.jpg"
+  },
+  {
+    "title": "66 IMG 6781",
+    "image": "images/66-IMG_6781.jpg"
+  },
+  {
+    "title": "67 20260329 084606 2",
+    "image": "images/67-20260329_084606 2.jpg"
+  },
+  {
+    "title": "68 IMG 6789",
+    "image": "images/68-IMG_6789.jpg"
+  },
+  {
+    "title": "69 IMG 20260828 185641",
+    "image": "images/69-IMG_20260828_185641.jpg"
+  },
+  {
+    "title": "7 DSC08024 (1)",
+    "image": "images/7-DSC08024 (1).jpg"
+  },
+  {
+    "title": "7 DSC08285",
+    "image": "images/7-DSC08285.jpg"
+  },
+  {
+    "title": "7 DSC08285 1",
+    "image": "images/7-DSC08285_1.jpg"
+  },
+  {
+    "title": "7 IMG 0660",
+    "image": "images/7-IMG_0660.jpg"
+  },
+  {
+    "title": "7 IMG 6174",
+    "image": "images/7-IMG_6174.jpg"
+  },
+  {
+    "title": "7 PXLCAM 1790385064500",
+    "image": "images/7-PXLCAM_1790385064500.jpg"
+  },
+  {
+    "title": "8 DSC08024",
+    "image": "images/8-DSC08024.jpg"
+  },
+  {
+    "title": "8 DSC08296",
+    "image": "images/8-DSC08296.jpg"
+  },
+  {
+    "title": "8 DSC08296 1",
+    "image": "images/8-DSC08296_1.jpg"
+  },
+  {
+    "title": "8 IMG 0670",
+    "image": "images/8-IMG_0670.jpg"
+  },
+  {
+    "title": "8 IMG 6177",
+    "image": "images/8-IMG_6177.jpg"
+  },
+  {
+    "title": "8 PXLCAM 1790385833336",
+    "image": "images/8-PXLCAM_1790385833336.jpg"
+  },
+  {
+    "title": "9 DSC08034",
+    "image": "images/9-DSC08034.jpg"
+  },
+  {
+    "title": "9 DSC08298",
+    "image": "images/9-DSC08298.jpg"
+  },
+  {
+    "title": "9 DSC08298 1",
+    "image": "images/9-DSC08298_1.jpg"
+  },
+  {
+    "title": "9 IMG 0672",
+    "image": "images/9-IMG_0672.jpg"
+  },
+  {
+    "title": "9 IMG 6180",
+    "image": "images/9-IMG_6180.jpg"
+  },
+  {
+    "title": "9 PXLCAM 1790386076684",
+    "image": "images/9-PXLCAM_1790386076684.jpg"
+  },
+  {
+    "title": "Ascii Art",
+    "image": "images/ascii-art.gif"
   },
   {
     "title": "Ascii Art",
@@ -634,6 +1450,10 @@
   {
     "title": "Retouch 2026020619223620",
     "image": "images/retouch_2026020619223620.webp"
+  },
+  {
+    "title": "Screenshot 20260317 223952 Gallery",
+    "image": "images/Screenshot_20260317_223952_Gallery.png"
   },
   {
     "title": "Terrace",
